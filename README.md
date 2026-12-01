@@ -5,6 +5,7 @@ Professor: Prof. Eng. Mestre Rafael Bispo
 
 ## Equipe
 - Guilherme Gonçalves da Silva - usuário GitHub: guilherme015goncalves-code
+- Cleiton Silva de Aguiar - usuário GitHub: cleitonaguiar
 
 ## Problema e solução
 Foi identificado em um banheiro de uma residência apresentava um vazamento na parede, para resolver este problema, foi necessário fazer uma vistoria com vários acompanhamentos visando solucionar o vazamento da forma mais eficaz e com melhor solução.
